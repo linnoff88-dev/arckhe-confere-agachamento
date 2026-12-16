@@ -31,7 +31,7 @@ por un equipo para entrenar en casa. Marca cada punto que hayas comprobado perso
 ## Sin comprar nada: la prueba de hoy
 1. Coloca el celular a un costado, a la altura de la cadera y a unos 2–3 metros de distancia.
 2. Graba 5 sentadillas.
-3. Abre el [**medidor**](https://inematds.github.io/confere-agachamento/kit/medidor.html?lang=es), pausa el video en el punto más bajo y marca
+3. Abre el [**medidor**](https://linnoff88-dev.github.io/arckhe-confere-agachamento/kit/medidor.html?lang=es), pausa el video en el punto más bajo y marca
    la cadera, la rodilla y el tobillo.
 4. Repite la prueba de frente para ver si la rodilla se va hacia adentro.
 

@@ -1,6 +1,6 @@
 # 🪞 Confere Agachamento — a personal trainer’s eye on your phone video
 
-[![Confere Agachamento](guia/assets/banner-en.jpg)](https://inematds.github.io/confere-agachamento/guia/en/)
+[![Confere Agachamento](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-confere-agachamento/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,24 +14,24 @@ phone and a browser.
 
 ## 📖 User guide
 
-Full guide (landing page and step-by-step instructions): **https://inematds.github.io/confere-agachamento/guia/en/**
+Full guide (landing page and step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-confere-agachamento/guia/en/**
 
 🎬 Video: https://youtube.com/shorts/PeuMRwf9BhI
 
-🧰 Online squat checker (opens in your browser, no installation needed): **https://inematds.github.io/confere-agachamento/kit/medidor.html?lang=en**
+🧰 Online squat checker (opens in your browser, no installation needed): **https://linnoff88-dev.github.io/arckhe-confere-agachamento/kit/medidor.html?lang=en**
 
 ## To get started, paste this prompt into your AI assistant (Claude Code or Codex)
 
 ```
-Read the repository at https://github.com/inematds/confere-agachamento (the README, kit/medidor.html, kit/angulos.js, and kit/checklist-espelho-ou-app.en.md). Explain in plain language what the squat checker measures and what it doesn't measure. Don't install or change anything until I say yes. Once I say yes, download the kit to a folder of mine, run the tests and show me that they passed, and open the squat checker in my browser. Then guide me through recording my squat from the side and from the front, and help me interpret the result. If I'm thinking about buying a fitness mirror or a camera-based workout app, go through the checklist with me item by item and add up the costs over 12 and 24 months. Remind me that this doesn't replace a fitness or healthcare professional.
+Read the repository at https://github.com/linnoff88-dev/arckhe-confere-agachamento (the README, kit/medidor.html, kit/angulos.js, and kit/checklist-espelho-ou-app.en.md). Explain in plain language what the squat checker measures and what it doesn't measure. Don't install or change anything until I say yes. Once I say yes, download the kit to a folder of mine, run the tests and show me that they passed, and open the squat checker in my browser. Then guide me through recording my squat from the side and from the front, and help me interpret the result. If I'm thinking about buying a fitness mirror or a camera-based workout app, go through the checklist with me item by item and add up the costs over 12 and 24 months. Remind me that this doesn't replace a fitness or healthcare professional.
 ```
 
 ## How to use it without installing and where to download it
 
-- **Just want to use it without installing anything?** Open the [online squat checker](https://inematds.github.io/confere-agachamento/kit/medidor.html?lang=en).
+- **Just want to use it without installing anything?** Open the [online squat checker](https://linnoff88-dev.github.io/arckhe-confere-agachamento/kit/medidor.html?lang=en).
   Your video stays on your device. The calculation runs in your browser. Verified on December 15, 2026.
 - **Where can I download it?** The kit is a web page you can open directly in your browser. The repository is
-  https://github.com/inematds/confere-agachamento
+  https://github.com/linnoff88-dev/arckhe-confere-agachamento
 
 ## What the kit doesn’t do
 
@@ -74,7 +74,7 @@ leg, outward knee movement, a wide stance (slanted line), and an invalid leg sel
 
 ### Run the squat checker locally
 ```bash
-git clone https://github.com/inematds/confere-agachamento
+git clone https://github.com/linnoff88-dev/arckhe-confere-agachamento
 cd confere-agachamento
 xdg-open kit/medidor.html   # on Mac: open kit/medidor.html · on Windows: start kit\medidor.html
 ```
@@ -93,4 +93,4 @@ xdg-open kit/medidor.html   # on Mac: open kit/medidor.html · on Windows: start
 
 ---
 
-A free, open-source kit from [INEMA.CLUB](https://inema.club).
+A free, open-source kit from [ARCKHÉ AI](https://arckhe).

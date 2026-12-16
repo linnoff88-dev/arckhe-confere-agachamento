@@ -30,7 +30,7 @@ Use this checklist before buying a smart mirror, subscribing to an app that clai
 ## A test you can do today without buying anything
 1. Set your phone up to film you from the side, at hip height and about 2–3 meters away.
 2. Record yourself doing 5 squats.
-3. Open the **[squat checker](https://inematds.github.io/confere-agachamento/kit/medidor.html?lang=en)**, pause at the bottom of the squat, and mark your hip, knee, and ankle.
+3. Open the **[squat checker](https://linnoff88-dev.github.io/arckhe-confere-agachamento/kit/medidor.html?lang=en)**, pause at the bottom of the squat, and mark your hip, knee, and ankle.
 4. Repeat from the front to see if your knee moves inward.
 
 This helps you decide whether you need a device to watch your form or whether filming yourself occasionally is enough.

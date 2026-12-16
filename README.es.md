@@ -1,6 +1,6 @@
 # 🪞 Confere Agachamento — el ojo de tu entrenador en el video de tu celular
 
-[![Confere Agachamento](guia/assets/banner-es.jpg)](https://inematds.github.io/confere-agachamento/guia/es/)
+[![Confere Agachamento](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-confere-agachamento/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,24 +14,24 @@ navegador.
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación + instrucciones paso a paso): **https://inematds.github.io/confere-agachamento/guia/es/**
+Guía completa (página de presentación + instrucciones paso a paso): **https://linnoff88-dev.github.io/arckhe-confere-agachamento/guia/es/**
 
 🎬 Video: https://youtube.com/shorts/PeuMRwf9BhI
 
-🧰 Medidor en línea (se abre en el navegador, sin instalar nada): **https://inematds.github.io/confere-agachamento/kit/medidor.html?lang=es**
+🧰 Medidor en línea (se abre en el navegador, sin instalar nada): **https://linnoff88-dev.github.io/arckhe-confere-agachamento/kit/medidor.html?lang=es**
 
 ## Para empezar: pega este pedido en tu IA (Claude Code o Codex)
 
 ```
-Lee el repositorio https://github.com/inematds/confere-agachamento (el README, kit/medidor.html, kit/angulos.js y kit/checklist-espelho-ou-app.es.md). Explícame en palabras sencillas qué mide el medidor y qué no mide. No instales ni cambies nada hasta que yo te dé el visto bueno. Cuando te lo dé, descarga el kit en una carpeta mía, ejecuta las pruebas, muéstrame que pasaron y abre el medidor en mi navegador. Después, guíame para grabar mi sentadilla de lado y de frente, y revisa el resultado conmigo. Si estoy pensando en comprar un espejo o una app de entrenamiento con cámara, revisa conmigo la lista de verificación punto por punto y calcula el costo total a 12 y 24 meses. Recuerda que esto no sustituye a un profesional de la educación física o de la salud.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-confere-agachamento (el README, kit/medidor.html, kit/angulos.js y kit/checklist-espelho-ou-app.es.md). Explícame en palabras sencillas qué mide el medidor y qué no mide. No instales ni cambies nada hasta que yo te dé el visto bueno. Cuando te lo dé, descarga el kit en una carpeta mía, ejecuta las pruebas, muéstrame que pasaron y abre el medidor en mi navegador. Después, guíame para grabar mi sentadilla de lado y de frente, y revisa el resultado conmigo. Si estoy pensando en comprar un espejo o una app de entrenamiento con cámara, revisa conmigo la lista de verificación punto por punto y calcula el costo total a 12 y 24 meses. Recuerda que esto no sustituye a un profesional de la educación física o de la salud.
 ```
 
 ## Cómo usarlo sin instalar y dónde descargarlo
 
-- **¿Solo quieres usarlo, sin instalar nada?** Abre el [medidor en línea](https://inematds.github.io/confere-agachamento/kit/medidor.html?lang=es).
+- **¿Solo quieres usarlo, sin instalar nada?** Abre el [medidor en línea](https://linnoff88-dev.github.io/arckhe-confere-agachamento/kit/medidor.html?lang=es).
   El cálculo se hace en tu navegador y el video se queda en tu dispositivo. Verificado el 15/12/2026.
 - **¿Dónde descargarlo?** El kit es una página que se abre en el navegador. Puedes descargarlo desde el repositorio:
-  https://github.com/inematds/confere-agachamento
+  https://github.com/linnoff88-dev/arckhe-confere-agachamento
 
 ## Qué no promete el kit
 
@@ -75,7 +75,7 @@ y una selección de pierna no válida. El 15/12/2026 pasaron 15 de 15 pruebas.
 
 ### Ejecutar el medidor localmente
 ```bash
-git clone https://github.com/inematds/confere-agachamento
+git clone https://github.com/linnoff88-dev/arckhe-confere-agachamento
 cd confere-agachamento
 xdg-open kit/medidor.html   # en Mac: open kit/medidor.html · en Windows: start kit\medidor.html
 ```
@@ -94,4 +94,4 @@ xdg-open kit/medidor.html   # en Mac: open kit/medidor.html · en Windows: start
 
 ---
 
-Kit abierto y gratuito de [INEMA.CLUB](https://inema.club).
+Kit abierto y gratuito de [ARCKHÉ AI](https://arckhe).
